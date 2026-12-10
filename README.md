@@ -10,11 +10,11 @@ A lightweight, client-side tool that lets you quickly check which models your AP
 ## How to Use
 
 ### **Option 1 — Use Online Version**
-Simply open the hosted version: [modelaccessviewer.binhua.org](https://modelaccessviewer.binhua.org) or [mav.binhua.org](https://mav.binhua.org)
+Simply open the hosted version: [modelaccessviewer.binhua.org](https://modelaccessviewer.binhua.org)
 
 ### **Option 2 — Run Locally**
 1. Download `index.html`
-2. Serve it with any static HTTP server, such as [hua — A painless static file server](https://binhua.org/hua)(**Highly recommended:**  )
+2. Serve it with any static HTTP server, such as [Appman](https://appman.binhua.org)(**Highly recommended:**  )
 
 ## Alternatively
 you can also check model access from your terminal:
